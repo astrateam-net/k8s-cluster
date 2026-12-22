@@ -53,7 +53,7 @@ spec:
           app:
             image:
               repository: ghcr.io/joeferner/redis-commander
-              tag: latest@sha256:1ad484c1fc0a3b4072dfa2bb10d44f0eba8ecb342c8c0f9e17cb21a6557e4b7e
+              tag: latest@sha256:eccef9bc82cebd2551f576fd0bf4c26bd8c6639f167ff7c8acf606f946ac2958
             env:
               REDIS_HOST: redis-api-dragonfly.default.svc.cluster.local
               REDIS_PORT: 6379
